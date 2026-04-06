@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HOSTIFY</title>
+
+<!-- خط احترافي -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+/* العنوان */
+.header {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 52px;
+  font-style: italic;
+  letter-spacing: 4px;
+  color: white;
+  text-shadow: 0 0 15px rgba(56,189,248,0.8),
+               0 0 25px rgba(56,189,248,0.6);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  min-height: 75vh;
+  padding: 20px;
+}
+
+.plan {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 20px;
+  width: 270px;
+  text-align: center;
+  transition: 0.4s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.plan:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(56,189,248,0.5);
+}
+
+.price {
+  font-size: 30px;
+  margin: 15px 0;
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+button {
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(56,189,248,0.6);
+}
+
+/* الفوتر الفخم */
+.footer {
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 15px;
+  color: #94a3b8;
+  border-top: 1px solid rgba(56,189,248,0.3);
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  position: relative;
+  overflow: hidden;
+}
+
+.footer span {
+  font-weight: 600;
+  color: #38bdf8;
+  cursor: pointer;
+  transition: 0.4s;
+  position: relative;
+}
+
+.footer span::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background: #38bdf8;
+  transition: 0.4s;
+}
+
+.footer span:hover {
+  color: white;
+}
+
+.footer span:hover::after {
+  width: 100%;
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">HOSTIFY</div>
+
+<div class="container">
+
+  <div class="plan">
+    <h2>Monthly Plan</h2>
+    <div class="price">150 EGP</div>
+    <p>Perfect for beginners</p>
+    <a href="https://t.me/YOUR_USERNAME" target="_blank">
+      <button>Buy Now</button>
+    </a>
+  </div>
+
+  <div class="plan">
+    <h2>6 Months Plan</h2>
+    <div class="price">900 EGP</div>
+    <p>Best value</p>
+    <a href="https://t.me/YOUR_USERNAME" target="_blank">
+      <button>Buy Now</button>
+    </a>
+  </div>
+
+  <div class="plan">
+    <h2>Yearly Plan</h2>
+    <div class="price">1800 EGP</div>
+    <p>For professionals</p>
+    <a href="https://t.me/YOUR_USERNAME" target="_blank">
+      <button>Buy Now</button>
+    </a>
+  </div>
+
+</div>
+
+<div class="footer">
+  Developed with ❤️ by <span>moraa</span>
+</div>
+
+</body>
+</html>
